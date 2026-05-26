@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "open-wearables-rest-cli"
-version = "0.1.0"
+version = "0.1.1"
 description = "Generated Open Wearables REST CLI for users, providers, sync status, summaries, timeseries, and webhooks"
 readme = "README.md"
 requires-python = ">=3.10"
