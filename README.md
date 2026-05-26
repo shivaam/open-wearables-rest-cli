@@ -26,11 +26,17 @@ https://api.openwearables.io
 
 ## Examples
 
-Public/read-only provider inspection:
+### Verified Commands
+
+These commands were run successfully before publishing `0.1.0`.
+
+Public/read-only provider inspection against `https://api.openwearables.io`:
 
 ```bash
 open-wearables-rest-cli external-providers get --output-format json
 ```
+
+Result marker: the response included known providers such as `Apple Health`.
 
 Local/self-hosted user and sync workflows:
 
